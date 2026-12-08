@@ -92,3 +92,4 @@ h1 { font-size: 46px; line-height: 1.22; letter-spacing: -.02em; margin: 0; font
   .nav { display: none; }
   .top-in { justify-content: space-between; }
 }
+.ver.soon { color: #C2410C; background: #FFF1E6; padding: 3px 9px; border-radius: 999px; }

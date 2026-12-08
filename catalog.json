@@ -2,34 +2,18 @@
   "format": 1,
   "updated": "2026-12-08",
   "hub": {
-    "version": "0.1.0",
-    "file": "https://github.com/vmann0113/vcreate-site/releases/download/hub-0.1.0/VCreateHub-0.1.0.exe",
-    "sha256": "386603c876d65be469dd83287a6858d250bdac89ba9dba416deb33abba260daa",
+    "version": "0.1.1",
+    "file": "https://github.com/vmann0113/vcreate-site/releases/download/hub-0.1.1/VCreateHub-0.1.1.exe",
+    "sha256": "6f01a82d95004fe4448070fd910948d74623b386aee6ce9e57e4f50b300b3727",
     "size": 6597120
   },
   "products": [
-    {
-      "key": "illust",
-      "version": "0.1.0",
-      "file": "https://github.com/vmann0113/vcreate-site/releases/download/apps-2026.12.08/VCreateIllust-Package-0.1.0.exe",
-      "sha256": "d7cd486b529cb82c2938cfecf5d92cb51951a522621920c83ac8d4f2dd1ce249",
-      "size": 132067604,
-      "notes": ""
-    },
     {
       "key": "pdf",
       "version": "1.0.2",
       "file": "https://github.com/vmann0113/vcreate-site/releases/download/apps-2026.12.08/VCreatePDF-Package-1.0.2.exe",
       "sha256": "33e664a0af566ddda534774bd7be8f0f08b1611090007921f1c5eb8f7bac7d8d",
       "size": 126526552,
-      "notes": ""
-    },
-    {
-      "key": "photo",
-      "version": "0.1.0",
-      "file": "https://github.com/vmann0113/vcreate-site/releases/download/apps-2026.12.08/VCreatePhoto-Package-0.1.0.exe",
-      "sha256": "f5acedbfdd4cb4022b611d7e5a38bac9632cf3adb36ebc65c78ee37df17252fb",
-      "size": 128229244,
       "notes": ""
     },
     {

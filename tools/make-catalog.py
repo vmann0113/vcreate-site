@@ -6,6 +6,8 @@ src, hub, apps_tag, hub_tag = sys.argv[1:5]
 REL = 'https://github.com/vmann0113/vcreate-site/releases/download/'
 SITE = 'https://vmann0113.github.io/vcreate-site/'
 KEYS = {'VCreatePDF': 'pdf', 'VCreateIllust': 'illust', 'VCreatePhoto': 'photo', 'VCreateViewer': 'viewer', 'VCreatePhotoStudio': 'studio'}
+# 유료 앱(PHOTO·ILLUST)은 대표 지시(2026-12-08)로 아직 공개 목록에 넣지 않는다
+PRIVATE = {'photo', 'illust'}
 def sha(p):
     h = hashlib.sha256()
     with open(p, 'rb') as f:
@@ -14,7 +16,7 @@ def sha(p):
 products = []
 for f in sorted(os.listdir(src)):
     m = re.match(r'^(VCreate[A-Za-z]+)-(Package|Setup)-([0-9.]+)\.exe$', f)
-    if not m or m.group(1) not in KEYS: continue
+    if not m or m.group(1) not in KEYS or KEYS[m.group(1)] in PRIVATE: continue
     p = os.path.join(src, f)
     products.append({'key': KEYS[m.group(1)], 'version': m.group(3), 'file': REL + apps_tag + '/' + f, 'sha256': sha(p), 'size': os.path.getsize(p), 'notes': ''})
 hv = hub_tag.split('-', 1)[1]

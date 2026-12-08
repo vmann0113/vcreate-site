@@ -10,6 +10,8 @@
       var el = document.querySelector('.ver[data-key="' + p.key + '"]');
       if (el && p.version) el.textContent = '버전 ' + p.version;
     });
+    // 공개 목록에 없는 앱(유료 앱 등)은 '출시 준비 중'
+    document.querySelectorAll('.ver').forEach(function (el) { if (!el.textContent) { el.textContent = '출시 준비 중'; el.classList.add('soon'); } });
     var promos = (d.promos || []).filter(function (p) { return p.title && (p.section === 'soon' || p.section === 'company'); });
     if (!promos.length) return;
     var host = document.getElementById('promos');
