@@ -1,0 +1,18 @@
+[
+  {
+    "id": "3d-venue",
+    "section": "soon",
+    "title": "3D 행사장 시안 프로그램(가칭)",
+    "text": "PDF 평면도에서 행사장 조감도·조명 연출 실사 시안까지",
+    "image": "promo/3d-venue.png",
+    "badge": "출시 예정"
+  },
+  {
+    "id": "easystamp-checkin",
+    "section": "company",
+    "title": "이지스탬프 체크인",
+    "text": "행사 현장 등록·출입 확인 데스크",
+    "image": "promo/easystamp.png",
+    "badge": "준비 중"
+  }
+]
