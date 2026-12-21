@@ -6,8 +6,8 @@ src, hub, apps_tag, hub_tag = sys.argv[1:5]
 REL = 'https://github.com/vmann0113/vcreate-site/releases/download/'
 SITE = 'https://vmann0113.github.io/vcreate-site/'
 KEYS = {'VCreatePDF': 'pdf', 'VCreateIllust': 'illust', 'VCreatePhoto': 'photo', 'VCreateViewer': 'viewer', 'VCreatePhotoStudio': 'studio'}
-# 유료 앱(PHOTO·ILLUST)은 대표 지시(2026-12-08)로 아직 공개 목록에 넣지 않는다
-PRIVATE = {'photo', 'illust'}
+# 유료 앱(PHOTO·ILLUST)은 대표 지시(2026-12-08)로, PHOTO STUDIO는 구독 잠금 때문에(2026-12-21) 공개 목록에 넣지 않는다
+PRIVATE = {'photo', 'illust', 'studio'}
 def sha(p):
     h = hashlib.sha256()
     with open(p, 'rb') as f:

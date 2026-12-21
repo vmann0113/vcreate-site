@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "updated": "2026-12-08",
+  "updated": "2026-12-21",
   "hub": {
     "version": "0.1.1",
     "file": "https://github.com/vmann0113/vcreate-site/releases/download/hub-0.1.1/VCreateHub-0.1.1.exe",
@@ -14,14 +14,6 @@
       "file": "https://github.com/vmann0113/vcreate-site/releases/download/apps-2026.12.08/VCreatePDF-Package-1.0.2.exe",
       "sha256": "33e664a0af566ddda534774bd7be8f0f08b1611090007921f1c5eb8f7bac7d8d",
       "size": 126526552,
-      "notes": ""
-    },
-    {
-      "key": "studio",
-      "version": "1.0.0",
-      "file": "https://github.com/vmann0113/vcreate-site/releases/download/apps-2026.12.08/VCreatePhotoStudio-Setup-1.0.0.exe",
-      "sha256": "a2a2b625f7daa5812fd3f97aad5d60a093ee9cad32a12b6f01544ff1aeadb59e",
-      "size": 212783616,
       "notes": ""
     },
     {
