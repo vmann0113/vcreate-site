@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "updated": "2026-12-23",
+  "updated": "2026-12-29",
   "hub": {
     "version": "0.1.1",
     "file": "https://github.com/vmann0113/vcreate-site/releases/download/hub-0.1.1/VCreateHub-0.1.1.exe",
@@ -10,10 +10,10 @@
   "products": [
     {
       "key": "pdf",
-      "version": "1.0.2",
-      "file": "https://github.com/vmann0113/vcreate-site/releases/download/apps-2026.12.08/VCreatePDF-Package-1.0.2.exe",
-      "sha256": "33e664a0af566ddda534774bd7be8f0f08b1611090007921f1c5eb8f7bac7d8d",
-      "size": 126526552,
+      "version": "1.0.5",
+      "file": "https://github.com/vmann0113/vcreate-site/releases/download/apps-2026.12.29/VCreatePDF-Package-1.0.5.exe",
+      "sha256": "d07a5edea1de26693cfc0eed055ee273fdbe2285cc65eb0b3aa2a2e4fd7e443d",
+      "size": 126560319,
       "notes": ""
     },
     {

@@ -1,23 +1,25 @@
 // catalog.json(설치 앱과 같은 목록)에서 버전·설치 앱 주소·홍보를 채운다. 바깥 요청 없음(같은 사이트 파일만 읽음).
 (function () {
-  fetch('catalog.json', { cache: 'no-cache' }).then(function (r) { return r.ok ? r.json() : null; }).then(function (d) {
+  var root = document.body.getAttribute('data-root') || '';
+  function mb(n) { return n ? Math.round(n / 1048576) + 'MB' : ''; }
+  fetch(root + 'catalog.json', { cache: 'no-cache' }).then(function (r) { return r.ok ? r.json() : null; }).then(function (d) {
     if (!d || d.format !== 1) return;
     if (d.hub && d.hub.file && /^https:\/\//.test(d.hub.file)) {
       document.querySelectorAll('.js-hub-link').forEach(function (a) { a.href = d.hub.file; });
       document.querySelectorAll('.js-hub-ver').forEach(function (s) { s.textContent = d.hub.version ? '· ' + d.hub.version : ''; });
+      document.querySelectorAll('.js-hub-size').forEach(function (s) { s.textContent = mb(d.hub.size); });
+      document.querySelectorAll('.js-hub-sha').forEach(function (s) { s.textContent = d.hub.sha256 || ''; });
     }
     (d.products || []).forEach(function (p) {
-      var el = document.querySelector('.ver[data-key="' + p.key + '"]');
-      if (el && p.version) el.textContent = '버전 ' + p.version;
+      document.querySelectorAll('.ver[data-key="' + p.key + '"]').forEach(function (el) { if (p.version) el.textContent = '공개 버전 ' + p.version; });
     });
-    // 공개 목록에 없는 앱(유료 앱 등)은 '출시 준비 중'
-    document.querySelectorAll('.ver').forEach(function (el) { if (!el.textContent) { el.textContent = '출시 준비 중'; el.classList.add('soon'); } });
+    var host = document.getElementById('promos');
+    if (!host) return;
     var promos = (d.promos || []).filter(function (p) { return p.title && (p.section === 'soon' || p.section === 'company'); });
     if (!promos.length) return;
-    var host = document.getElementById('promos');
     host.textContent = '';
     promos.forEach(function (p) {
-      var art = document.createElement('article'); art.className = 'promo';
+      var art = document.createElement('article'); art.className = 'promo panel';
       if (p.image) { var img = document.createElement('img'); img.src = p.image; img.alt = ''; img.loading = 'lazy'; art.appendChild(img); }
       var box = document.createElement('div');
       var badge = document.createElement('span'); badge.className = 'badge' + (p.section === 'soon' ? ' soon' : '');
